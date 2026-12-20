@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Hey, snooze five. Your gym shoes, cold floor, and 9am meeting have accepted it: the blanket won custody. I tried."
+LINE = "Snooze five. Witnesses agree: gym shoes surrendered, cold floor gave up, 9am meeting accepted blanket won custody of you. I tried."
 
 def main() -> None:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
