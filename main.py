@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Write the alarm clock's fifth-snooze text."""
+"""Write the alarm clock's fifth-snooze text.
+
+The clock narrates its own defeat: after five snoozes it stops
+arguing and simply records that the blanket won.
+"""
 import os
 from pathlib import Path
 
-LINE = "Snooze five. Witnesses agree: gym shoes surrendered, cold floor gave up, 9am meeting accepted blanket won custody of you. I tried."
+LINE = "Snooze five. Witnesses agree: gym shoes surrendered, cold floor gave up, 9am meeting accepted the blanket won custody of you. I tried."
 
 def main() -> None:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
