@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Fifth snooze. Last night you promised you'd get up at six, but the blanket is winning again."
+LINE = "Hey, snooze five. Your gym shoes, cold floor, and 9am meeting have accepted it: the blanket won custody. I tried."
 
 def main() -> None:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
